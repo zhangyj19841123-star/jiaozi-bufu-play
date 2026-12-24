@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+
+  <title>饺子不服 · 热气开场 0.8.0</title>
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <link rel="icon" href="data:,">
+
+  <!--http://www.html5rocks.com/en/mobile/mobifying/-->
+  <meta name="viewport"
+        content="width=device-width,user-scalable=no,initial-scale=1,minimum-scale=1,maximum-scale=1,minimal-ui=true"/>
+
+  <!--https://developer.apple.com/library/safari/documentation/AppleApplications/Reference/SafariHTMLRef/Articles/MetaTags.html-->
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="format-detection" content="telephone=no">
+
+  <!-- force webkit on 360 -->
+  <meta name="renderer" content="webkit"/>
+  <meta name="force-rendering" content="webkit"/>
+  <!-- force edge on IE -->
+  <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1"/>
+  <meta name="msapplication-tap-highlight" content="no">
+
+  <!-- force full screen on some browser -->
+  <meta name="full-screen" content="yes"/>
+  <meta name="x5-fullscreen" content="true"/>
+  <meta name="360-fullscreen" content="true"/>
+
+  <!--fix fireball/issues/3568 -->
+  <!--<meta name="browsermode" content="application">-->
+  <meta name="x5-page-mode" content="app">
+
+  <!--<link rel="apple-touch-icon" href=".png" />-->
+  <!--<link rel="apple-touch-icon-precomposed" href=".png" />-->
+
+  <link rel="stylesheet" type="text/css" href="style.css"/>
+
+<link rel="preload" as="script" href="index.js">
+<link rel="preload" as="script" href="application.js">
+<link rel="preload" as="script" href="cocos-js/cc.js">
+<link rel="preload" as="fetch" crossorigin="anonymous" href="src/settings.json">
+<link rel="preload" as="fetch" crossorigin="anonymous" href="src/effect.bin">
+<link rel="preload" as="script" href="src/chunks/bundle.js">
+<link rel="preload" as="fetch" crossorigin="anonymous" href="assets/internal/config.json">
+<link rel="preload" as="script" crossorigin="anonymous" href="assets/internal/index.js">
+<link rel="preload" as="fetch" crossorigin="anonymous" href="assets/main/config.json">
+<link rel="preload" as="script" crossorigin="anonymous" href="assets/main/index.js">
+<link rel="preload" as="fetch" crossorigin="anonymous" href="assets/resources/config.json">
+<link rel="preload" as="script" crossorigin="anonymous" href="assets/resources/index.js">
+<link rel="preload" as="fetch" crossorigin="anonymous" href="assets/internal/import/0a/0adc9b847.json">
+<link rel="preload" as="fetch" crossorigin="anonymous" href="assets/main/import/ba/ba21476f-2866-4f81-9c4d-6e359316e448.json">
+<link rel="preload" as="fetch" crossorigin="anonymous" href="assets/main/import/d7/d758772f-ce05-4932-8b56-760ef86790be.json">
+<link rel="preload" as="fetch" crossorigin="anonymous" href="assets/main/import/fd/fd8ec536-a354-4a17-9c74-4f3883c378c8.json">
+<link rel="preload" as="fetch" crossorigin="anonymous" href="assets/resources/import/0a/0aae34ba1.json">
+<link rel="preload" as="fetch" crossorigin="anonymous" href="assets/resources/import/44/44f7557d-4ea9-4f51-a70e-28f545756a1a.json">
+<link rel="preload" as="fetch" crossorigin="anonymous" href="assets/resources/import/4d/4d3d52cf-07e6-4096-8845-730423ec8833.json">
+<link rel="preload" as="fetch" crossorigin="anonymous" href="assets/resources/import/6e/6ecf3f91-091c-4f73-a15b-da47cac22398.json">
+<link rel="preload" as="fetch" crossorigin="anonymous" href="assets/resources/import/b2/b20a955d-0749-4464-bd38-ebd2a61457f6.json">
+<link rel="preload" as="fetch" crossorigin="anonymous" href="assets/resources/import/b7/b7e58718-6d86-4038-820d-73d6983f88ef.json">
+<link rel="preload" as="fetch" crossorigin="anonymous" href="assets/resources/import/b9/b97ed2ea-93b6-4edf-bcc2-bdd050d320ab.json">
+<link rel="preload" as="fetch" crossorigin="anonymous" href="assets/resources/import/ca/ca1ea607-6d48-4637-adc6-c8017ea0b8c8.json">
+<link rel="preload" as="fetch" crossorigin="anonymous" href="assets/resources/import/e7/e72c3e7f-085c-48d9-aaaf-ff6c923d62d1.json">
+<link rel="preload" as="fetch" crossorigin="anonymous" href="assets/resources/import/f9/f9ea70c7-6745-40c4-a829-cd0441ba8bf8.json">
+</head>
+<body>
+<!-- Inline first paint, before the engine or its stylesheet arrives. -->
+<div id="steam-start" role="status" aria-live="polite">
+  <div>
+    <svg viewBox="0 0 150 152" width="150" height="152" aria-hidden="true" fill="none" stroke="#f8c980" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+      <g id="steam-wisp" stroke-width="2">
+        <path d="M58 40c11-13-10-13 0-26M75 34c11-14-10-17 0-30M92 40c11-13-10-13 0-26"/>
+      </g>
+      <g transform="translate(75 149) scale(1 -1)">
+        <path stroke="#ae6f3d" d="M-59 55C-59 71 59 71 59 55"/>
+        <path fill="#582a18" d="M-43 57C-38 65-37 84-26 84Q-22 96-12 93Q-5 102 4 97Q14 99 20 91Q30 91 33 80C38 76 38 65 43 57C37 49-35 49-43 57Z"/>
+        <path stroke-width="1.8" d="M-26 84q-6-7 6-15M-12 93q-6-7 3-15M4 97q-6-7-1-15M20 91q-6-7-5-15M33 80q-6-7-8-15"/>
+        <path d="M-59 55C-59 39 59 39 59 55L56 25C54 11-54 11-56 25Z"/>
+        <path stroke="#ae6f3d" stroke-width="1.3" d="M-58 48C-57 32 57 32 58 48M-57 33C-56 17 56 17 57 33M-33 39V24M33 39V24"/>
+      </g>
+    </svg>
+    <b>饺子不服</b>
+    <i></i>
+    <span>后厨准备中</span>
+    <button type="button" hidden>重新加载</button>
+  </div>
+</div>
+<style>
+#steam-start{position:fixed;inset:0;display:grid;place-items:center;z-index:1000;background:#291410;color:#ffefd2;text-align:center;font:14px system-ui,sans-serif}
+#steam-start>div{transform:scale(min(1.35,calc(100vw / 390px),calc(100vh / 490px)))}
+#steam-start svg,#steam-start b,#steam-start i,#steam-start span{display:block;margin:auto}
+#steam-start b{font-size:44px;line-height:48px}
+#steam-start i{width:208px;height:4px;border-radius:3px;margin:48px auto 14px;overflow:hidden;background:#693e2c}
+#steam-start i:after{content:"";display:block;width:42%;height:100%;border-radius:4px;background:#f8c980;animation:warm 1.15s ease-in-out infinite alternate}
+#steam-start span{color:#f8c980}
+#steam-start button{padding:11px 24px;border:1px solid #f8c980;color:inherit;background:#842919;font-size:16px;border-radius:10px;margin:18px auto}
+#steam-wisp{animation:rise 1.3s ease-in-out infinite alternate}
+@keyframes warm{from{transform:translateX(0)}to{transform:translateX(138%)}}
+@keyframes rise{from{transform:translateY(3px);opacity:.6}to{transform:translateY(-2px);opacity:1}}
+@media (prefers-reduced-motion:reduce){#steam-wisp,#steam-start i:after{animation:none}}
+</style>
+<script>
+(function(){
+  const el=document.getElementById('steam-start'), btn=el.querySelector('button')
+  let lang
+  try{lang=localStorage.getItem('jiaozi.bufu.language.v1')}catch{}
+  if(lang==='tw'){
+    el.querySelector('b').textContent='餃子不服'
+    el.querySelector('span').textContent='後廚準備中'
+    btn.textContent='重新載入'
+  }
+  if(lang==='en'){
+    el.querySelector('b').textContent='Dumpling Dash'
+    el.querySelector('b').style.fontSize='32px'
+    el.querySelector('span').textContent='Warming up'
+    btn.textContent='Reload'
+  }
+  btn.onclick=()=>location.reload()
+  const slow=setTimeout(()=>{btn.hidden=false},12000)
+  window.addEventListener('kitchen-engine-ready',()=>{
+    clearTimeout(slow)
+    // The engine has arrived. Its default splash overlaps the main texture downloads.
+    for(const path of ["assets/resources/native/44/44f7557d-4ea9-4f51-a70e-28f545756a1a.jpg","assets/resources/native/4d/4d3d52cf-07e6-4096-8845-730423ec8833.jpg","assets/resources/native/6e/6ecf3f91-091c-4f73-a15b-da47cac22398.jpg","assets/resources/native/b2/b20a955d-0749-4464-bd38-ebd2a61457f6.png","assets/resources/native/b7/b7e58718-6d86-4038-820d-73d6983f88ef.jpg","assets/resources/native/b9/b97ed2ea-93b6-4edf-bcc2-bdd050d320ab.png","assets/resources/native/ca/ca1ea607-6d48-4637-adc6-c8017ea0b8c8.jpg","assets/resources/native/e7/e72c3e7f-085c-48d9-aaaf-ff6c923d62d1.jpg","assets/resources/native/f9/f9ea70c7-6745-40c4-a829-cd0441ba8bf8.jpg"]){
+      const link=document.createElement('link')
+      link.rel='preload'
+      link.as='image'
+      link.crossOrigin='anonymous'
+      link.href=path
+      document.head.appendChild(link)
+    }
+    requestAnimationFrame(()=>requestAnimationFrame(()=>el.remove()))
+  },{once:true})
+})()
+</script>
+
+  <div id="GameDiv" cc_exact_fit_screen="true">
+      <div id="Cocos3dGameContainer">
+        <canvas id="GameCanvas" oncontextmenu="event.preventDefault()" tabindex="99"></canvas>
+      </div>
+    </div>
+  
+
+<!-- Polyfills bundle. -->
+
+<script src="src/polyfills.bundle.js" charset="utf-8"> </script>
+
+
+<!-- SystemJS support. -->
+<script src="src/system.bundle.js" charset="utf-8"> </script>
+
+<!-- Import map -->
+<script src="src/import-map.json" type="systemjs-importmap" charset="utf-8"> </script>
+
+<script>
+    System.import('./index.js').catch(function(err) { console.error(err); })
+</script>
+
+</body>
+</html>
